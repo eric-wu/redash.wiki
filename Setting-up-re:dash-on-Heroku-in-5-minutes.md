@@ -83,8 +83,11 @@ Uploading slug... done
 Success, slug is https://api.anvilworks.org/slugs/...
 Releasing to rd-demo... ........done, v7
 ```
-
-8. Verify that your app is running:
+8. Create the metadata database:
+    ```bash
+    $ heroku run "./manage.py database create_tables"
+    ```
+9. Verify that your app is running:
 ```bash
 $ heroku ps
 === web (1X): `honcho start -f Procfile.heroku -p $PORT`
