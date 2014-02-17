@@ -4,26 +4,26 @@ Prerequisites:
 
 Steps:
 
-1. Install necessary Heroku cli plugins:
+1.. Install necessary Heroku cli plugins:
 ```bash
 $ heroku plugins:install git://github.com/ddollar/heroku-config.git
 Installing heroku-config... done
 $ heroku plugins:install https://github.com/ddollar/heroku-push
 Installing heroku-push... done
 ```
-2. Create new Heroku application:
+2.. Create new Heroku application:
 ```bash
 $ heroku create [APPNAME]
 Creating ancient-springs-2474... done, stack is cedar
 http://rd-demo.herokuapp.com/ | git@heroku.com:rd-demo.git
 ```
 
-3. Either export app name (in this case `rd-demo`) as HEROKU_APP or add to each heroku command `--app [APPNAME]`.
+3.. Either export app name (in this case `rd-demo`) as HEROKU_APP or add to each heroku command `--app [APPNAME]`.
 ```bash
 $ export HEROKU_APP=rd-demo
 ```
 
-4. Install necessary addons:
+4.. Install necessary addons:
 ```bash
 $ heroku addons:add redistogo:nano
 Adding redistogo:nano on ancient-springs-2474... done, v3 (free)
@@ -38,7 +38,7 @@ Use `heroku addons:docs heroku-postgresql` to view documentation.
 ```
 (see below for limitations)
 
-5. Create .env configuration file. Use the following as a template:
+5.. Create .env configuration file. Use the following as a template:
 ```
 REDASH_REDIS_URL=
 REDASH_CONNECTION_ADAPTER=pg
@@ -59,12 +59,12 @@ REDASH_WORKERS_COUNT=2
 * `REDASH_STATIC_ASSETS_PATH`: leave as in the example.
 * `REDASH_WORKERS_COUNT`: leave as is. Tweak it if necessary (the more workers, the more queries run in parallel).
 
-6. Push the config to Heroku:
+6.. Push the config to Heroku:
 ```bash
 $ heroku config:push
 Config in .env written to rd-demo
 ```
-7. Find the URL to the latest release of re:dash from the [releases page](https://github.com/EverythingMe/redash/releases) and push it to your Heroku instance:
+7.. Find the URL to the latest release of re:dash from the [releases page](https://github.com/EverythingMe/redash/releases) and push it to your Heroku instance:
 ```bash
 $ heroku push https://github.com/EverythingMe/redash/releases/download/v0.3.2%2Bb126/redash.0.3.2.b126.tar.gz
 Launching build process... done
@@ -83,18 +83,20 @@ Uploading slug... done
 Success, slug is https://api.anvilworks.org/slugs/...
 Releasing to rd-demo... ........done, v7
 ```
-8. Create the metadata database:
-    ```bash
-    $ heroku run "./manage.py database create_tables"
-    ```
-9. Verify that your app is running:
+
+8.. Create the metadata database:
+```bash
+$ heroku run "./manage.py database create_tables"
+```
+
+9.. Verify that your app is running:
 ```bash
 $ heroku ps
 === web (1X): `honcho start -f Procfile.heroku -p $PORT`
 web.1: up 2014/02/17 22:18:53 (~ 6s ago)
 ```
 
-9. Open the app: `heroku open`. Login and start querying!
+10.. Open the app: `heroku open`. Login and start querying!
 
 ##Limitations 
 Redis - 5MB
