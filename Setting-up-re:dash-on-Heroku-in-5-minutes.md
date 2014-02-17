@@ -1,9 +1,9 @@
-##Prerequisites:
+###Prerequisites:
 
 1. Heroku account
 2. [Heroku toolbelt](https://toolbelt.heroku.com/)
 
-##Steps:
+###Steps:
 
 1. Install necessary Heroku cli plugins:
 
@@ -111,10 +111,10 @@
 
 10. Open the app: `heroku open`. Login and start querying!
 
-##Limitations 
-Redis - 5MB
-Postgres - 10K rows.
+###Limitations 
+* Redis - 5MB
+* Postgres - 10K rows.
 
-##Help
+###Help
 
 Something not working? Ask on IRC (#redash on Freenode) or send email to the mailing list.
