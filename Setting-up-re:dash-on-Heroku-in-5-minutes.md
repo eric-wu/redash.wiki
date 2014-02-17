@@ -5,7 +5,7 @@
 
 ##Steps:
 
-1.. Install necessary Heroku cli plugins:
+1. Install necessary Heroku cli plugins:
 ```bash
 $ heroku plugins:install git://github.com/ddollar/heroku-config.git
 Installing heroku-config... done
