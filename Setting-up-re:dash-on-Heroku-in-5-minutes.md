@@ -6,7 +6,7 @@
 ##Steps:
 
 1. Install necessary Heroku cli plugins:
-```bash
+   ```bash
 $ heroku plugins:install git://github.com/ddollar/heroku-config.git
 Installing heroku-config... done
 $ heroku plugins:install https://github.com/ddollar/heroku-push
