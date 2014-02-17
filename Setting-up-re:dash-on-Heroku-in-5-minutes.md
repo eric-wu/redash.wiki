@@ -1,9 +1,9 @@
-Prerequisites:
+##Prerequisites:
 
 1. Heroku account
 2. [Heroku toolbelt](https://toolbelt.heroku.com/)
 
-Steps:
+##Steps:
 
 1.. Install necessary Heroku cli plugins:
 ```bash
