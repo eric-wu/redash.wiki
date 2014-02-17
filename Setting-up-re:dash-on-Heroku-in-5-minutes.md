@@ -56,8 +56,7 @@
    REDASH_DATABASE_URL=postgres://
    REDASH_STATIC_ASSETS_PATH=/app/rd_ui/dist/
    REDASH_WORKERS_COUNT=2
-   ```
-   
+   ```   
    * `REDASH_REDIS_URL`: copy the `REDISTOGO_URL` value (type `heroku config` to get it).
    * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [[re:dash    connection adapter options]] for details).
    * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. *If you leave this empty,    anyone will be able to access your re:dash instance*.
@@ -66,6 +65,7 @@
    * `REDASH_DATABASE_URL`: copy the value of Heroku postgres database you created before (type `heroku    config` to get it).
    * `REDASH_STATIC_ASSETS_PATH`: leave as in the example.
    * `REDASH_WORKERS_COUNT`: leave as is. Tweak it if necessary (the more workers, the more queries run in parallel).
+
 
 6. Push the config to Heroku:
 
