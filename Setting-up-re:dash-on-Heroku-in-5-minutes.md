@@ -12,7 +12,7 @@ Installing heroku-config... done
 $ heroku plugins:install https://github.com/ddollar/heroku-push
 Installing heroku-push... done
 ```
-2.. Create new Heroku application:
+2. Create new Heroku application:
 ```bash
 $ heroku create [APPNAME]
 Creating ancient-springs-2474... done, stack is cedar
