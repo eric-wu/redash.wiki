@@ -34,14 +34,9 @@
    ```bash
    $ heroku addons:add redistogo:nano
    Adding redistogo:nano on ancient-springs-2474... done, v3 (free)
-   Use `heroku addons:docs redistogo` to view documentation.
+
    $ heroku addons:add heroku-postgresql:dev
    Adding heroku-postgresql:dev on ancient-springs-2474... done, v4 (free)
-   Attached as HEROKU_POSTGRESQL_CRIMSON_URL
-   Database has been created and is available
-    ! This database is empty. If upgrading, you can transfer
-    ! data from another database with pgbackups:restore.
-   Use `heroku addons:docs heroku-postgresql` to view documentation.
    ```
    (see below for limitations)
 
@@ -79,19 +74,8 @@
 
    ```bash
    $ heroku push https://github.com/EverythingMe/redash/releases/download/v0.3.2%2Bb126/redash.0.3.2.b126.tar.gz
-   Launching build process... done
-   Preparing app for compilation... done
-   Fetching buildpack... done
-   Detecting buildpack... done, Buildkit+Python
-   Fetching cache... empty
-   Compiling app...
-     Compiling for Python
-   
      [...]
    
-   Putting cache... done
-   Creating slug... done
-   Uploading slug... done
    Success, slug is https://api.anvilworks.org/slugs/...
    Releasing to rd-demo... ........done, v7
    ```
