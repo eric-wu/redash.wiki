@@ -15,7 +15,7 @@
    Installing heroku-push... done
    ```
 
-2. Create new Heroku application:
+2. Create a new Heroku application:
 
    ```bash
    $ heroku create [APPNAME]
@@ -23,7 +23,7 @@
    http://rd-demo.herokuapp.com/ | git@heroku.com:rd-demo.git
    ```
 
-3. Either export app name (in this case `rd-demo`) as HEROKU_APP or add to each heroku command `--app [APPNAME]`.
+3. Either export app name (in this case `rd-demo`) as HEROKU_APP, or add `--app [APPNAME]` to every heroku command.
 
    ```bash
    $ export HEROKU_APP=rd-demo
@@ -38,7 +38,7 @@
    $ heroku addons:add heroku-postgresql:dev
    Adding heroku-postgresql:dev on ancient-springs-2474... done, v4 (free)
    ```
-   (see below for limitations)
+   (see [limitations](#limitations))
 
 5. Create .env configuration file. Use the following as a template:
 
@@ -54,9 +54,9 @@
    REDASH_WORKERS_COUNT=2
    ```   
    * `REDASH_REDIS_URL`: copy the `REDISTOGO_URL` value (type `heroku config` to get it).
-   * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [[re:dash    connection adapter options]] for details).
-   * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. *If you leave this empty,    anyone will be able to access your re:dash instance*.
-   * `REDASH_ADMINS`: comma separated lists of users (email addresses) you want to be admins in the system.
+   * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: *re:dash    connection adapter options* for details).
+   * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. [[If you leave this empty,    anyone will be able to access your re:dash instance]].
+   * `REDASH_ADMINS`: comma separated list of users (email addresses) you want to be admins in the system.
    * `REDASH_COOKIE_SECRET`: some random secret string to sign your cookies with.
    * `REDASH_DATABASE_URL`: copy the value of Heroku postgres database you created before (type `heroku    config` to get it).
    * `REDASH_STATIC_ASSETS_PATH`: leave as in the example.
@@ -70,7 +70,7 @@
    Config in .env written to rd-demo
    ```
 
-7. Find the URL to the latest release of re:dash from the [releases page](https://github.com/EverythingMe/redash/releases) and push it to your Heroku instance:
+7. Find the URL to the latest re:dash release from the [releases page](https://github.com/EverythingMe/redash/releases) and push it to your Heroku instance:
 
    ```bash
    $ heroku push https://github.com/EverythingMe/redash/releases/download/v0.3.2%2Bb126/redash.0.3.2.b126.tar.gz
