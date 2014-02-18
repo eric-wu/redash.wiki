@@ -10,6 +10,7 @@
    ```bash
    $ heroku plugins:install git://github.com/ddollar/heroku-config.git
    Installing heroku-config... done
+
    $ heroku plugins:install https://github.com/ddollar/heroku-push
    Installing heroku-push... done
    ```
