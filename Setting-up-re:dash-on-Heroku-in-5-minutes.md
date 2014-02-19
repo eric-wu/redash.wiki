@@ -54,7 +54,7 @@
    REDASH_WORKERS_COUNT=2
    ```   
    * `REDASH_REDIS_URL`: copy the `REDISTOGO_URL` value (type `heroku config` to get it).
-   * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [[re:dash    connection adapter options]] for details).
+   * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [re:dash    connection adapter options](https://github.com/EverythingMe/redash/wiki/re:dash-connection-adapter-options) for details).
    * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. _**If you leave this empty, anyone will be able to access your re:dash instance**_.
    * `REDASH_ADMINS`: comma separated list of users (email addresses) you want to be admins in the system.
    * `REDASH_COOKIE_SECRET`: some random secret string to sign your cookies with.
