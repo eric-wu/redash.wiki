@@ -23,5 +23,7 @@ REDASH_CONNECTION_ADAPTER=graphite
 REDASH_CONNECTION_STRING={'url': 'https://graphite.yourcompany.com', 'auth': ('user', 'password'), 'verify': True}
 ```
 
-Temporary - link to issue.
+## Multiple data sources
+
+Eventually we want to support multiple data sources in re:dash. As part of this we will move to storing data source settings in the database & give the user the option to set them in "runtime". To get updated when this happens, follow [issue #12](https://github.com/EverythingMe/redash/issues/12).
 
