@@ -102,6 +102,8 @@
 * The RedisToGo nano instance has only 5MB. This should be enough, but we currently don't evict old keys so the Redis memory usage will keep growing. To be notified when this will be resolved, watch [issue #106](https://github.com/EverythingMe/redash/issues/106).
 * The Heroku Postgres free plan is limited to 10K rows. This should be enough for small usage, but eventually you will probably grow beyond this (every query you make is a row, every query result cached is a row, ...). Also at the moment we re:dash stores all query results it ever had, but in the UI you can only access the latest. Cleanup mechanism is in planning; to be notified when it will be ready, watch [issue #107](https://github.com/EverythingMe/redash/issues/107).
 
+  If you would like to grow beyond this limitation, you can either switch to one of the other plans Heroku offers or use Amazon RDS service.
+
 ###Help
 
-Something not working? Ask on IRC (#redash on Freenode) or send an email to the mailing list.
+Something not working? Ask on IRC (#redash on [Freenode](http://www.freenode.net/)) or send an email to the [mailing list (Google Group)](https://groups.google.com/forum/#!forum/redash-users).
