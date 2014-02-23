@@ -39,8 +39,35 @@ If you need help with how to do it, feel free to reach out.
   $ sudo -u postgres createdb ubuntu --owner=ubuntu
   ```
 
-5. Create configuration/env file:
-6. Create tables: `./manage.py database create_tables`.
+5. Download example .env (configuration) file:
+
+  ```bash
+  $ https://gist.githubusercontent.com/arikfr/9175395/raw/0681b944cf3e996a823f62756e9d1bf78a277e94/.env
+  ```
+
+6. Edit the .env file with your favorite editor:
+
+   * `REDASH_REDIS_URL`: the URL to the Redis instance, if you followed this guide, leave as is.
+   * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [re:dash    connection adapter options](https://github.com/EverythingMe/redash/wiki/re:dash-connection-adapter-options) for details).
+   * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. _**If you leave this empty, anyone will be able to access your re:dash instance**_.
+   * `REDASH_ADMINS`: comma separated list of users (email addresses) you want to be admins in the system.
+   * `REDASH_COOKIE_SECRET`: some random secret string to sign your cookies with.
+   * `REDASH_DATABASE_URL`: database URL to the metadata database for re:dash to use. If you followed this guide, leave as is.
+   * `REDASH_STATIC_ASSETS_PATH`: leave as is.
+   * `REDASH_WORKERS_COUNT`: leave as is. Tweak it if necessary (the more workers, the more queries run in parallel).
+
+7. Source the `.env` file (for convenience, you might want to add this to the `.bashrc` file of your user):
+
+  ```bash
+  $ source .env
+  ```
+
+6. Create tables: 
+
+  ```bash
+  ./manage.py database create_tables
+  ```
+
 8. Setup upstart.
 9. Setup nginx site.
 10. Curl `http://localhost/ping`.
