@@ -1,14 +1,33 @@
-###Requirements:
+This guide assumes you're running on Ubuntu 12.04 or newer.
 
-* Redis
-* PostgreSQL
-* Python 2.7 & pip
 
-###Steps:
+1. Install Redis, PostgreSQL and pip:
 
-1. Download the [latest release](https://github.com/everythingme/redash/releases).
-2. Extract the tar ball.
-3. Install Python requirements: `pip install -r requirements.txt`.
+  ```bash
+  $ sudo apt-get install python-pip redis-server postgresql
+  ```
+
+2. Download latest re:dash [release](https://github.com/everythingme/redash/releases).
+
+  ```bash
+  $ wget https://github.com/EverythingMe/redash/releases/download/v0.3.2%2Bb126/redash.0.3.2.b126.tar.gz
+  ```
+
+3. Create `/opt/redash` folder and extract the tarball:
+
+  ```bash
+  $ sudo mkdir /opt/redash
+  $ sudo chown ubuntu:ubuntu /opt/redash
+  $ tar -C /opt/redash -xvf redash.0.3.2.b126.tar.gz
+  ```
+
+4. Install Python requirements:
+
+  ```bash
+  $ cd /opt/redash
+  $ sudo pip install -r requirements.txt
+  ```
+
 4. Create configuration file. 
 5. Create database: `./manage.py database create_tables`.
 6. Start the web server: `./manage.py runserver`.
