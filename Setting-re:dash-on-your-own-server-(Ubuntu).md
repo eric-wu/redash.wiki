@@ -74,13 +74,21 @@ If you need help with how to do it, feel free to reach out.
   $ sudo pip install gunicorn
   ```
 
-8. Setup upstart.
+8. Get upstart configuration files:
 
   ```bash
   $ sudo wget -O /etc/init/redash_web.conf https://gist.githubusercontent.com/arikfr/9175395/raw/7d04680446d06da15829b942d8a4b81586ade166/redash_web.conf
+  $ sudo wget -O /etc/init/redash_updater.conf https://gist.githubusercontent.com/arikfr/9175395/raw/a6e421a987525d49a27f55c4419a9f5bc88a5ddc/redash_web.conf
   ```
 
-9. Setup nginx site.
+9. Start services:
+
+  ```bash
+  $ sudo start redash_updater
+  $ sudo start redash_web
+  ```
+
+10. Setup nginx site.
 10. Curl `http://localhost/ping`.
 8. Open `http://localhost:80/` and query away.
 
