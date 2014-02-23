@@ -4,7 +4,7 @@ This guide assumes you're running on Ubuntu 12.04 or newer.
 1. Install Redis, PostgreSQL and pip:
 
   ```bash
-  $ sudo apt-get install python-pip redis-server postgresql
+  $ sudo apt-get install python-pip redis-server postgresql postgresql-server-dev-9.1
   ```
 
 2. Download latest re:dash [release](https://github.com/everythingme/redash/releases).
