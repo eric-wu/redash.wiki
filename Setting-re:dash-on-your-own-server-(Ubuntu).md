@@ -1,10 +1,10 @@
 This guide assumes you're running on Ubuntu 12.04 or newer.
 
 
-1. Install Redis, PostgreSQL and pip:
+1. Install Redis, PostgreSQL, pip and dev packages:
 
   ```bash
-  $ sudo apt-get install python-pip redis-server postgresql postgresql-server-dev-9.1
+  $ sudo apt-get install python-pip redis-server postgresql postgresql-server-dev-9.1 python-dev
   ```
 
 2. Download latest re:dash [release](https://github.com/everythingme/redash/releases).
@@ -28,7 +28,8 @@ This guide assumes you're running on Ubuntu 12.04 or newer.
   $ sudo pip install -r requirements.txt
   ```
 
-4. Create configuration file. 
+5. Create configuration/env file:
+
 5. Create database: `./manage.py database create_tables`.
 6. Start the web server: `./manage.py runserver`.
 7. Start the worker: `./manage.py runworker`.
