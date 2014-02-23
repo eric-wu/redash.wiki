@@ -55,7 +55,6 @@ If you need help with how to do it, feel free to reach out.
    * `REDASH_DATABASE_URL`: database URL to the metadata database for re:dash to use. If you followed this guide, leave as is.
    * `REDASH_STATIC_ASSETS_PATH`: leave as is.
    * `REDASH_WORKERS_COUNT`: leave as is. Tweak it if necessary (the more workers, the more queries run in parallel).
-
 7. Source the `.env` file (for convenience, you might want to add this to the `.bashrc` file of your user):
 
   ```bash
