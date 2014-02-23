@@ -46,7 +46,6 @@ If you need help with how to do it, feel free to reach out.
   ```
 
 6. Edit the `.env` file with your favorite editor:
-
    * `REDASH_REDIS_URL`: the URL to the Redis instance, if you followed this guide, leave as is.
    * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [re:dash    connection adapter options](https://github.com/EverythingMe/redash/wiki/re:dash-connection-adapter-options) for details).
    * `REDASH_GOOGLE_APPS_DOMAIN`: Google Apps domain you want to authenticate with. _**If you leave this empty, anyone will be able to access your re:dash instance**_.
