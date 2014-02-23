@@ -1,6 +1,9 @@
 This guide assumes you're running on Ubuntu 12.04 or newer. 
 
-Also note that for production usage, you might want to tweak it a little (for example: create a different non root user for running re:dash). If you need help with how to do it, feel free to reach out.
+Also note that for production usage, you might want to tweak it a little:
+1. Create a different non root user for running re:dash. 
+2. Enforce HTTPS.
+If you need help with how to do it, feel free to reach out.
 
 1. Install Redis, PostgreSQL, pip and dev packages:
 
@@ -38,9 +41,10 @@ Also note that for production usage, you might want to tweak it a little (for ex
 
 5. Create configuration/env file:
 6. Create tables: `./manage.py database create_tables`.
-6. Start the web server: `./manage.py runserver`.
-7. Start the worker: `./manage.py runworker`.
-8. Open `http://localhost:5000/` and query away.
+8. Setup upstart.
+9. Setup nginx site.
+10. Curl `http://localhost/ping`.
+8. Open `http://localhost:80/` and query away.
 
 ###Help
 
