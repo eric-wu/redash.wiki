@@ -39,13 +39,13 @@ If you need help with how to do it, feel free to reach out.
   $ sudo -u postgres createdb ubuntu --owner=ubuntu
   ```
 
-5. Download example .env (configuration) file:
+5. Download example `.env` (configuration) file:
 
   ```bash
-  $ https://gist.githubusercontent.com/arikfr/9175395/raw/0681b944cf3e996a823f62756e9d1bf78a277e94/.env
+  $ wget https://gist.githubusercontent.com/arikfr/9175395/raw/0681b944cf3e996a823f62756e9d1bf78a277e94/.env
   ```
 
-6. Edit the .env file with your favorite editor:
+6. Edit the `.env` file with your favorite editor:
 
    * `REDASH_REDIS_URL`: the URL to the Redis instance, if you followed this guide, leave as is.
    * `REDASH_CONNECTION_ADAPTER`, `REDASH_CONNECTION_STRING`: data source connection settings (see: [re:dash    connection adapter options](https://github.com/EverythingMe/redash/wiki/re:dash-connection-adapter-options) for details).
@@ -68,7 +68,18 @@ If you need help with how to do it, feel free to reach out.
   ./manage.py database create_tables
   ```
 
+9. Install `gunicorn`:
+
+  ```bash
+  $ sudo pip install gunicorn
+  ```
+
 8. Setup upstart.
+
+  ```bash
+  $ sudo wget -O /etc/init/redash_web.conf https://gist.githubusercontent.com/arikfr/9175395/raw/7d04680446d06da15829b942d8a4b81586ade166/redash_web.conf
+  ```
+
 9. Setup nginx site.
 10. Curl `http://localhost/ping`.
 8. Open `http://localhost:80/` and query away.
