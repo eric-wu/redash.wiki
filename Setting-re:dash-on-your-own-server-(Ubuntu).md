@@ -76,7 +76,7 @@ If you need help with how to do it, feel free to reach out.
 
   ```bash
   $ sudo wget -O /etc/init/redash_web.conf https://gist.githubusercontent.com/arikfr/9175395/raw/7d04680446d06da15829b942d8a4b81586ade166/redash_web.conf
-  $ sudo wget -O /etc/init/redash_updater.conf https://gist.githubusercontent.com/arikfr/9175395/raw/a6e421a987525d49a27f55c4419a9f5bc88a5ddc/redash_web.conf
+  $ sudo wget -O /etc/init/redash_updater.conf https://gist.githubusercontent.com/arikfr/9175395/raw/555bffd9e5f2e613d7ee9bf95b9e086b0679f212/redash_updater.conf
   ```
 
 9. Start services:
