@@ -1,7 +1,3 @@
-***
-Please note: **This is still work in progress; everything up to the Nginx part is ready.**
-***
-
 This guide assumes you're running on Ubuntu 12.04 or newer. 
 
 Also note that for production usage, you might want to tweak it a little:
