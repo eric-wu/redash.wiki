@@ -90,7 +90,7 @@ If you need help with how to do it, feel free to reach out.
 
   ```bash
   $ sudo rm /etc/nginx/sites-enabled/default
-  $ wget -O /etc/nginx/sites-available/redash https://gist.githubusercontent.com/arikfr/9175395/raw/3ee7ee8cefd1e36eacc37422c88f1927af730f99/redash
+  $ sudo wget -O /etc/nginx/sites-available/redash https://gist.githubusercontent.com/arikfr/9175395/raw/3ee7ee8cefd1e36eacc37422c88f1927af730f99/redash
   $ sudo ln -nfs /etc/nginx/sites-available/redash /etc/nginx/sites-enabled/redash
   $ sudo service nginx restart
   ```
