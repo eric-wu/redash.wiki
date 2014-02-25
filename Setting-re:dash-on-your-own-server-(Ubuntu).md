@@ -90,9 +90,17 @@ If you need help with how to do it, feel free to reach out.
   $ sudo start redash_web
   ```
 
-10. Setup nginx site.
-10. Curl `http://localhost/ping`.
-8. Open `http://localhost:80/` and query away.
+10. Setup nginx site:
+
+  ```bash
+  $ sudo rm /etc/nginx/sites-enabled/default
+  $ wget -O /etc/nginx/sites-available/redash https://gist.githubusercontent.com/arikfr/9175395/raw/3ee7ee8cefd1e36eacc37422c88f1927af730f99/redash
+  $ sudo ln -nfs /etc/nginx/sites-available/redash /etc/nginx/sites-enabled/redash
+  $ sudo service nginx restart
+  ```
+
+10. Curl `http://localhost/ping`. If you got `PONG` as a response, everything is working.
+11. Open `http://localhost/` and query away.
 
 ###Help
 
