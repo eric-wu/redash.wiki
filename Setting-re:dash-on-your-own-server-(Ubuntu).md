@@ -99,6 +99,8 @@ If you need help with how to do it, feel free to reach out.
   $ sudo service nginx restart
   ```
 
+  **The example nginx settings file is good for simple deployments. For production deployment you should add SSL and maybe some other tweaks**.
+
 10. Curl `http://localhost/ping`. If you got `PONG` as a response, everything is working.
 11. Open `http://localhost/` and query away.
 
