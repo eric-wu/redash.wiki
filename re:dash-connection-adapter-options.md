@@ -20,7 +20,7 @@ REDASH_CONNECTION_STRING="user= password= host= port=3306 dbname="
 
 ```bash
 REDASH_CONNECTION_ADAPTER=graphite
-REDASH_CONNECTION_STRING={'url': 'https://graphite.yourcompany.com', 'auth': ('user', 'password'), 'verify': True}
+REDASH_CONNECTION_STRING='{"url": "https://graphite.yourcompany.com", "auth": ["user", "password"], "verify": true}'
 ```
 
 ## Multiple data sources
