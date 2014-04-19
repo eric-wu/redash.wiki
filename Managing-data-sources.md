@@ -56,7 +56,3 @@ Notes:
 
 1. To obtain BigQuery credentials follow the guidelines at: https://developers.google.com/bigquery/authorization#service-accounts
 2. You need to install the `google-api-python-client` and `oauth2client` packages, as they are not included in the `requirements.txt` file.
-
-## Multiple data sources
-
-You can use multiple data sources in a single install of re:dash.
