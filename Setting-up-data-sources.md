@@ -40,10 +40,21 @@ $ bin/run ./manage.py ds import_from_settings
 * **Type**: mysql
 * **Options string format**: "user= password= host= port=3306 dbname="
 
+Note that you need to install the MySQLDb package as it is not included in the `requirements.txt` file.
+
 ### Graphite
 
 * **Type**: graphite
 * **Options string format**: '{"url": "https://graphite.yourcompany.com", "auth": ["user", "password"], "verify": true}'
+
+### Google BigQuery
+
+* **Type**: bigquery
+* **Options string format**: {"serviceAccount" : "43242343247-fjdfakljr3r2@developer.gserviceaccount.com", "privateKey" : "/somewhere/23fjkfjdsfj21312-privatekey.p12", "projectId" : "myproject-123" }
+
+Notes:
+1. To obtain BigQuery credentials follow the guidelines at: https://developers.google.com/bigquery/authorization#service-accounts
+2. You need to install the `google-api-python-client` and `oauth2client` packages, as they are not included in the `requirements.txt` file.
 
 ## Multiple data sources
 
