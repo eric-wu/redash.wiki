@@ -1,0 +1,50 @@
+re:dash supports several types of data sources (see below the full list) and their management is done with the CLI (`manage.py`):
+
+### Create new data source
+
+```bash
+$ bin/run ./manage.py ds new {name} {type} {options}
+```
+
+Where `{name}` is the name of the new data source, `{type}` is one of the supported types and `{options}` is the connection string. For example:
+
+```bash
+$ bin/run ./manage.py ds "Postgres" "pg" "dbname=database"
+```
+
+See below for the different supported data sources types and the relevant options string format.
+
+### Listing existing data sources
+```bash
+$ bin/run ./manage.py ds list
+```
+
+### Import from settings (environment variables)
+
+If you have a data source already defined in your environment variables, and haven't upgraded from an old version, you can use this command to import it into the data sources list.
+
+```bash
+$ bin/run ./manage.py ds import_from_settings
+```
+(it accept options `--name` argument to set the name, otherwise it will be named "Default")
+
+## Supported data sources
+
+### PostgreSQL / Redshift
+
+* **Type**: pg
+* **Options string format**: "user= password= host= port=5439 dbname="
+
+### MySQL
+
+* **Type**: mysql
+* **Options string format**: "user= password= host= port=3306 dbname="
+
+### Graphite
+
+* **Type**: graphite
+* **Options string format**: '{"url": "https://graphite.yourcompany.com", "auth": ["user", "password"], "verify": true}'
+
+## Multiple data sources
+
+You can use multiple data sources in a single install of re:dash.
