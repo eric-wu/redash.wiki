@@ -1,3 +1,5 @@
+# This instructions became outdated and will be updated soon. In the meantime, if you need help setting up re:dash, please feel free to contact Arik (@arikfr) directly.
+
 This guide assumes you're running on Ubuntu 12.04 or newer. 
 
 Also note that for production usage, you might want to tweak it a little:
