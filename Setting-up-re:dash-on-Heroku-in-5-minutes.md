@@ -1,3 +1,5 @@
+# This instructions became outdated and will be updated soon. In the meantime, if you need help setting up re:dash, please feel free to contact Arik (@arikfr) directly.
+
 ###Prerequisites:
 
 1. Heroku account
