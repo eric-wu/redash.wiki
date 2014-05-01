@@ -1,4 +1,4 @@
-This guide was tested on Ubuntu 12.04 on EC2 and Vagrant. 
+This guide was tested with Ubuntu 12.04 on EC2 and Vagrant. 
 
 The following steps should be executed on your re:dash instance:
 
