@@ -1,7 +1,5 @@
 This guide was tested on Ubuntu 12.04 on EC2 and Vagrant. 
 
-### Provision the machine
-
 1. Download the provisioning script:
 
   ```bash
