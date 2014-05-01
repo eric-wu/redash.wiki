@@ -75,7 +75,7 @@
 7. Find the URL to the latest re:dash release from the [releases page](https://github.com/EverythingMe/redash/releases) and push it to your Heroku instance:
 
    ```bash
-   $ heroku push https://github.com/EverythingMe/redash/releases/download/v0.3.2%2Bb126/redash.0.3.2.b126.tar.gz
+   $ heroku push https://github.com/EverythingMe/redash/releases/download/v0.3.6%2Bb352/redash.0.3.6.b352.tar.gz
      [...]
    
    Success, slug is https://api.anvilworks.org/slugs/...
