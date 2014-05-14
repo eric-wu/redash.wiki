@@ -38,7 +38,7 @@ $ bin/run ./manage.py ds import_from_settings
 ### MySQL
 
 * **Type**: mysql
-* **Options string format**: "user= password= host= port=3306 dbname="
+* **Options string format**: "Server=localhost;User=;Pwd=;Database="
 
 Note that you need to install the MySQLDb package as it is not included in the `requirements.txt` file.
 
