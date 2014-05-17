@@ -1,3 +1,5 @@
+** This guide works with re:dash versions up to 0.3.7. Version 0.4 switched to using Celery, and this guide doesn't support it yet.**
+
 This guide was tested with Ubuntu 12.04 on EC2 and Vagrant. 
 
 The following steps should be executed on your re:dash instance:
