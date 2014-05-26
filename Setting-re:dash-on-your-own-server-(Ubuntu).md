@@ -3,7 +3,7 @@
 
 ***
 
-**Important: Google disabled OpenID for new domains, which we were using for authentication until now. Watch #223 to get an update once we move to OAuth.**
+**Important: Google disabled OpenID for new domains, which we were using for authentication until now. Watch [#223](https://github.com/EverythingMe/redash/issues/223) to get an update once we move to OAuth.**
 
 ***
 
