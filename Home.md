@@ -5,3 +5,5 @@
 * Configuration
   * [Managing Data Sources](https://github.com/EverythingMe/redash/wiki/Managing-data-sources)
   * [Managing Users](https://github.com/EverythingMe/redash/wiki/Users-management)
+* Architecture
+  * [Query Execution Model](https://github.com/EverythingMe/redash/wiki/Query-Execution-Model)
