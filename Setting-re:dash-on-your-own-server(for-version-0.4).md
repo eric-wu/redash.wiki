@@ -7,7 +7,7 @@
 
 ***
 
-This guide was tested with Ubuntu 14.04.1 LTS. 
+This guide works well with Ubuntu 14.04.1 LTS. 
 
 The following steps should be executed on your re:dash instance:
 
