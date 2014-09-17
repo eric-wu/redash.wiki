@@ -1,4 +1,4 @@
-**This guide works with re:dash versions 0.4 with ubuntu 14.04.1 LTS**
+**This guide works with latest re:dash versions and was tested with ubuntu 14.04.1 LTS (although should work with other versions too).**
 
 
 ***
