@@ -47,7 +47,3 @@ The following steps should be executed on your re:dash instance:
 6. Open re:dash in your browser, login and enjoy.
 
 If this is a production setup, you should enforce HTTPS and make sure you set the cookie secret.
-
-###Help
-
-Something not working? Ask on IRC (#redash on [Freenode](http://www.freenode.net/)) or send an email to the [mailing list (Google Group)](https://groups.google.com/forum/#!forum/redash-users).
