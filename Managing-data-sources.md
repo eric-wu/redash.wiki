@@ -9,7 +9,7 @@ $ bin/run ./manage.py ds new {name} {type} {options}
 Where `{name}` is the name of the new data source, `{type}` is one of the supported types and `{options}` is the connection string. For example:
 
 ```bash
-$ bin/run ./manage.py ds "Postgres" "pg" "dbname=database"
+$ bin/run ./manage.py ds new "Postgres" "pg" "dbname=database"
 ```
 
 See below for the different supported data sources types and the relevant options string format.
