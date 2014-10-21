@@ -5,3 +5,4 @@
   * [Celery Workers Setup](https://github.com/EverythingMe/redash/wiki/Celery)
 * Architecture
   * [Query Execution Model](https://github.com/EverythingMe/redash/wiki/Query-Execution-Model)
+  * [Data Source results JSON format](https://github.com/EverythingMe/redash/wiki/re:dash-Data-Source-Results-JSON-Format)
