@@ -56,3 +56,15 @@ Notes:
 
 1. To obtain BigQuery credentials follow the guidelines at: https://developers.google.com/bigquery/authorization#service-accounts
 2. You need to install the `google-api-python-client`, `oauth2client` and `pyopenssl` packages (PyOpenSSL requires `libffi-dev` and `libssl-dev` packages), as they are not included in the `requirements.txt` file.
+
+### MongoDB
+
+* **Type**: mongo
+* **Options string format**: { "connectionString" : "mongodb://localhost:27017/mydb", "dbName" : "mydb" }
+
+For ReplicaSet databases use the following connection string:
+* **Options string format**: { "connectionString" : "mongodb://server1:27017,server2:27017/mydb", "dbName" : "mydb", "replicaSetName" : "myreplicaSet" }
+
+Notes:
+
+1. You need to install `pymongo`, as it is not included in the `requirements.txt` file.
