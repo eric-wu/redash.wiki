@@ -39,7 +39,7 @@ Download the provision script and run it on your machine. Note that:
 Once you created the instance with either the image or the script, you should have a running
 re:dash instance with everything you need to get started. You can even login to it with the user "admin" (password: "admin"). But to make it useful, there are a few more steps that you need to manually do to complete the setup:
 
-First ssh to your instance and change directory to `/opt/redash`.
+First ssh to your instance and change directory to `/opt/redash`. If you're using the GCE image, switch to root (`sudo su`).
 
 ### Users & Google Authentication setup
 
@@ -47,7 +47,7 @@ Most of the settings you need to edit are in the `/opt/redash/.env` file.
 
 1. Update the cookie secret (important! otherwise anyone can sign new cookies and impersonate users): change "veryverysecret" in the line: `export REDASH_COOKIE_SECRET=veryverysecret` to something else (you can use `pwgen 32 -1` to generate random string).
 
-2. By default we create an admin user with the password "admin". It's nice for demos but obviously won't fly for production. You can change the password with: `bin/run ./manage.py users password admin {new password}` (there is an open issue #315 to support changing password from the UI).
+2. By default we create an admin user with the password "admin". It's nice for demos but obviously won't fly for production. You can change the password with: `sudo -u redash bin/run ./manage.py users password admin {new password}` (there is an open issue #315 to support changing password from the UI).
 
 3. If you want to use Google OAuth to authenticate users, you need to register with Google (see instructions) and then add the needed configuration in the `.env` file:
 
@@ -59,7 +59,7 @@ Most of the settings you need to edit are in the `/opt/redash/.env` file.
 
   `REDASH_GOOGLE_CLIENT_ID` and `REDASH_GOOGLE_CLIENT_SECRET` are the values you get after registering with Google. `READASH_GOOGLE_APPS_DOMAIN` is used in case you want to limit access to certain Google apps domain (if you leave it empty anyone with a Google account can access your instance).
 
-4. If you have Google OAuth enabled you can just login to your instance, but if you want to grant admin permissions to your user, you can run: `bin/run ./manage.py users grant_admin {email}`.
+4. If you have Google OAuth enabled you can just login to your instance, but if you want to grant admin permissions to your user, you can run: `sudo -u redash bin/run ./manage.py users grant_admin {email}`.
 
 5. If you don't use Google OAuth or just need username/password logins, you can create additional users with the CLI (read [this wiki page](https://github.com/EverythingMe/redash/wiki/Users-management) for more information).
 
@@ -68,7 +68,7 @@ Most of the settings you need to edit are in the `/opt/redash/.env` file.
 To make re:dash truly useful, you need to setup your data sources in it. Currently all data sources management is done with the CLI:
 
 ```bash
-$ bin/run ./manage.py ds new "name" "type" "options"
+$ sudo -u redash bin/run ./manage.py ds new "name" "type" "options"
 ```
 
 See details in the [wiki](https://github.com/EverythingMe/redash/wiki/Managing-data-sources) for the different options. Your instance comes ready with dependencies needed to setup PostgreSQL, BigQuery, Redshift and MySQL sources.
