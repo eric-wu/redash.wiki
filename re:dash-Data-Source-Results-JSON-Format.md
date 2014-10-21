@@ -1,4 +1,4 @@
-All datasources in re:dash return the following results JSON format:
+All data sources in re:dash return the following results in JSON format:
 
 ```javascript
 {
