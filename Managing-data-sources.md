@@ -60,10 +60,10 @@ Notes:
 ### MongoDB
 
 * **Type**: mongo
-* **Options string format**: { "connectionString" : "mongodb://localhost:27017/mydb", "dbName" : "mydb" }
+* **Options string format**: { "connectionString" : "mongodb://user:password@localhost:27017/mydb", "dbName" : "mydb" }
 
 For ReplicaSet databases use the following connection string:
-* **Options string format**: { "connectionString" : "mongodb://server1:27017,server2:27017/mydb", "dbName" : "mydb", "replicaSetName" : "myreplicaSet" }
+* **Options string format**: { "connectionString" : "mongodb://user:pasword@server1:27017,server2:27017/mydb", "dbName" : "mydb", "replicaSetName" : "myreplicaSet" }
 
 Notes:
 
