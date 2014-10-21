@@ -73,6 +73,8 @@ $ bin/run ./manage.py ds new "name" "type" "options"
 
 See details in the [wiki](https://github.com/EverythingMe/redash/wiki/Managing-data-sources) for the different options. Your instance comes ready with dependencies needed to setup PostgreSQL, BigQuery, Redshift and MySQL sources.
 
+Follow issue #193 to know when UI was implemented to manage data sources.
+
 ## Misc
 
 * If this is a production setup, you should enforce HTTPS and make sure you set the cookie secret.
