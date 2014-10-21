@@ -34,7 +34,7 @@ Download the provision script and run it on your machine. Note that:
 1. You need to run the script as root.
 2. It was tested only on Ubuntu 12.04, Ubuntu 14.04 and Debian Wheezy.
 
-# Setup
+## Setup
 
 Once you created the instance with either the image or the script, you should have a running
 re:dash instance with everything you need to get started. Still there are a few steps that you
