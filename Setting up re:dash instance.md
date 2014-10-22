@@ -12,16 +12,16 @@ First, you need to add the images to your account:
 $ gcutil addimage redash-040b563 gs://redash-images/redash-040b563.tar.gz
 ```
 
-Then you need to launch an instance with this image. We use n1-standard-1 instance type with SSD based boot disk.
+Then you need to launch an instance with this image (we use n1-standard-1 instance type).
 
 Now proceed to ["Setup"](#setup).
 
 ### AWS
 
-Launch the instance with from the pre-baked AMI:
+Launch the instance with from the pre-baked AMI (for small deployments t2.micro should be enough):
 
-eu-west-1: https://console.aws.amazon.com/ec2/home?region=eu-west-1#LaunchInstanceWizard:ami=ami-f49f3183  
-us-east-1: https://console.aws.amazon.com/ec2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-f0b63298   
+eu-west-1: https://console.aws.amazon.com/ec2/home?region=eu-west-1#LaunchInstanceWizard:ami=ami-485bf53f  
+us-east-1: https://console.aws.amazon.com/ec2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-dcce49b4   
 
 If you want to launch it in a different region, please let us know and we will generate a new image.
 
