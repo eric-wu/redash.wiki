@@ -22,6 +22,7 @@ Launch the instance with from the pre-baked AMI (for small deployments t2.micro 
 
 eu-west-1: https://console.aws.amazon.com/ec2/home?region=eu-west-1#LaunchInstanceWizard:ami=ami-485bf53f  
 us-east-1: https://console.aws.amazon.com/ec2/home?region=us-east-1#LaunchInstanceWizard:ami=ami-dcce49b4   
+us-west-2: https://console.aws.amazon.com/ec2/home?region=us-west-2#LaunchInstanceWizard:ami=ami-a5793095
 
 If you want to launch it in a different region, please let us know and we will generate a new image.
 
