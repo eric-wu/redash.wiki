@@ -44,7 +44,7 @@ First ssh to your instance and change directory to `/opt/redash`. If you're usin
 
 ### Users & Google Authentication setup
 
-Most of the settings you need to edit are in the `/opt/redash/setup/env` file.
+Most of the settings you need to edit are in the `/opt/redash/.env` file.
 
 1. Update the cookie secret (important! otherwise anyone can sign new cookies and impersonate users): change "veryverysecret" in the line: `export REDASH_COOKIE_SECRET=veryverysecret` to something else (you can use `pwgen 32 -1` to generate random string).
 
