@@ -1,4 +1,4 @@
-There is a [provisioning script](https://github.com/EverythingMe/redash/blob/master/setup/bootstrap.sh) available that works on Ubuntu 12.04, Ubuntu 14.04 and Debian Wheezy. This script installs all needed dependencies and creates basic setup.
+The [provisioning script](https://github.com/EverythingMe/redash/blob/master/setup/bootstrap.sh) works on Ubuntu 12.04, Ubuntu 14.04 and Debian Wheezy (requires sudo, so won't work on minimal Wheezy). This script installs all needed dependencies and creates basic setup.
 
 To ease the process, there are also images for AWS and Google Compute Cloud. These images created with the same provision script using Packer.
 
