@@ -1,6 +1,7 @@
 To simplify contribution there is a [Vagrant box](https://vagrantcloud.com/redash/boxes/dev) available with all the needed software to run re:dash for development (use it only for development, for demo purposes there is [redash/demo](https://vagrantcloud.com/redash/boxes/demo) box and the AWS/GCE images).
 
 To get started with this box:
+
 1. Make sure you have recent version of [Vagrant](https://www.vagrantup.com/) installed. 
 2. Clone the re:dash repository: `git clone https://github.com/EverythingMe/redash.git`.
 2. Change dir into the repository (`cd redash`) and run run `vagrant up`. This might take some time the first time you run it, as it downloads the Vagrant virtual box.
