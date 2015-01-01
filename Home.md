@@ -1,4 +1,5 @@
 * [Setting up re:dash instance](https://github.com/EverythingMe/redash/wiki/Setting-up-re:dash-instance)
+* [Setting up development environment (using Vagrant)](https://github.com/EverythingMe/redash/wiki/Setting-up-development-environment-(using-Vagrant)) 
 * Configuration
   * [Managing Data Sources](https://github.com/EverythingMe/redash/wiki/Managing-data-sources)
   * [Managing Users](https://github.com/EverythingMe/redash/wiki/Users-management)
