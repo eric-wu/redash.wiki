@@ -48,7 +48,7 @@ Most of the settings you need to edit are in the `/opt/redash/.env` file.
 
 1. Update the cookie secret (important! otherwise anyone can sign new cookies and impersonate users): change "veryverysecret" in the line: `export REDASH_COOKIE_SECRET=veryverysecret` to something else (you can use `pwgen 32 -1` to generate random string).
 
-2. By default we create an admin user with the password "admin". It's nice for demos but obviously won't fly for production. You can change the password with: `sudo -u redash bin/run ./manage.py users password admin {new password}` (there is an open issue #315 to support changing password from the UI).
+2. By default we create an admin user with the password "admin". It's nice for demos but obviously won't fly for production. You can change the password by going into '/opt/redash/current' and typing: `sudo -u redash bin/run ./manage.py users password admin {new password}` (there is an open issue #315 to support changing password from the UI).
 
 3. If you want to use Google OAuth to authenticate users, you need to register with Google (see instructions) and then add the needed configuration in the `.env` file:
 
