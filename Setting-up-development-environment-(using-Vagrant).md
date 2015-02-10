@@ -8,5 +8,5 @@ To get started with this box:
 3. Once Vagrant is ready, ssh into the instance (`vagrant ssh`), and change dir to `/opt/redash/current` -- this is where your local repository copy synced to.
 3. Copy `.env` file into this directory (`cp ../.env ./`).
 4. From `/opt/redash/current/rd_ui` run `bower install` to install frontend packages. This can be done from your host machine as well, if you have bower installed.
-4. Start the server and background workers with `bin/run honcho start -f Procfile.dev`.
+4. Go back to `/opt/redash/current` and start the server and background workers with `bin/run honcho start -f Procfile.dev`.
 5. Now the server should be available on your host on port 9001 and you can login with username admin and password admin.
