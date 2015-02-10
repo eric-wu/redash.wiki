@@ -5,7 +5,7 @@ To get started with this box:
 1. Make sure you have recent version of [Vagrant](https://www.vagrantup.com/) installed. 
 2. Clone the re:dash repository: `git clone https://github.com/EverythingMe/redash.git`.
 2. Change dir into the repository (`cd redash`) and run run `vagrant up`. This might take some time the first time you run it, as it downloads the Vagrant virtual box.
-3. Once Vagrant is ready, ssh into the instance, and change dir to `/opt/redash/current` -- this is where your local repository copy synced to.
+3. Once Vagrant is ready, ssh into the instance (`vagrant ssh`), and change dir to `/opt/redash/current` -- this is where your local repository copy synced to.
 3. Copy `.env` file into this directory (`cp ../.env ./`).
 4. From `/opt/redash/current/rd_ui` run `bower install` to install frontend packages. This can be done from your host machine as well, if you have bower installed.
 4. Start the server and background workers with `bin/run honcho start -f Procfile.dev`.
