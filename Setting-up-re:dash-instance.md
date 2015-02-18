@@ -76,6 +76,10 @@ See details in the [wiki](https://github.com/EverythingMe/redash/wiki/Managing-d
 
 Follow issue #193 to know when UI was implemented to manage data sources.
 
+### How to upgrade?
+
+It's recommended to upgrade once in a while your re:dash instance to benefit from bug fixes and new features. See [here](https://github.com/EverythingMe/redash/wiki/Upgrade-Instructions) for full upgrade instructions (including Fabric script).
+
 ## Misc
 
 * If this is a production setup, you should enforce HTTPS and make sure you set the cookie secret.
