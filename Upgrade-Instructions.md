@@ -1,5 +1,12 @@
 It's recommended to upgrade your re:dash instance once there are new releases, to benefit from new features and bug fixes. The upgrade process is relatively simple, and assuming you used one of the base images we provide, you can just use the [Fabric](http://www.fabfile.org/) script provided here: https://gist.github.com/arikfr/440d1403b4aeb76ebaf8
 
+## How to run the Fabric script
+
+1. Install Fabric: `pip install fabric` (needed only once)
+2. Run the script: `fab -H{your re:dash host} -u{the ssh user for this host} deploy_latest_release`
+
+## What the Fabric script does
+
 Even if you didn't use the image, it's very likely you can reuse most of this script with small modifications. What this script does is:
 
 1. Find the URL of the latest release tarball (from [GitHub releases page](github.com/everythingme/redash/releases)).
