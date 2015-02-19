@@ -2,8 +2,9 @@ It's recommended to upgrade your re:dash instance once there are new releases, t
 
 ## How to run the Fabric script
 
-1. Install Fabric: `pip install fabric` (needed only once)
-2. Run the script: `fab -H{your re:dash host} -u{the ssh user for this host} deploy_latest_release`
+1. Install Fabric: `pip install fabric requests` (needed only once)
+2. Download the `fabfile.py` from the gist.
+3. Run the script: `fab -H{your re:dash host} -u{the ssh user for this host} deploy_latest_release`
 
 ## What the Fabric script does
 
