@@ -1,1 +1,1 @@
-Documentation moved to the website: http://redash.io/
+Project documentation moved to the website: http://redash.io/
